@@ -1,0 +1,13 @@
+name = "jobmate-relay"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+# After running: wrangler kv:namespace create JOBMATE_KV
+# paste the returned "id" value below
+kv_namespaces = [
+  { binding = "JOBMATE_KV", id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }
+]
+
+# Free tier limits (as of writing):
+#   100,000 KV reads/day, 1,000 KV writes/day, 100,000 worker requests/day
+# More than enough for personal/small-scale use of JobMate AI.
